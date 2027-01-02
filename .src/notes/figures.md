@@ -337,6 +337,7 @@ for (var i in figs) {
 		l2 = document.createElement('img');
 		l2.alt = alt;
 		l2.title = title;
+		l2.referrerPolicy = 'no-referrer';
 		l2.onerror = broken_img;
 		l2.src = 'https://static.myfigurecollection.net/upload/items/0/'
 			+ id + '-' + hash + ".jpg";
@@ -352,6 +353,7 @@ for (var i in figs) {
 			l2.href = 'https://myfigurecollection.net/pictures.php?itemId=' + id;
 
 				l3 = document.createElement('img');
+				l3.referrerPolicy = 'no-referrer';
 				l3.onerror = broken_img;
 				l3.src = 'https://static.myfigurecollection.net/upload/items/1/'
 					+ id + '-' + hash + ".jpg";
